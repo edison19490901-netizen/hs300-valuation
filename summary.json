@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-01",
   "indices": {
     "pe_ttm": {
       "current": 12.85,
-      "pct_all": 56.92,
+      "pct_all": 56.7,
       "min_all": 7.96,
-      "median_all": 12.53,
+      "median_all": 12.55,
       "max_all": 47.84,
-      "pct_10y": 68.33,
+      "pct_10y": 67.5,
       "min_10y": 9.61,
       "median_10y": 12.26,
       "max_10y": 15.95,
@@ -18,37 +18,37 @@
     },
     "pe_static": {
       "current": 13.41,
-      "pct_all": 52.69,
+      "pct_all": 52.49,
       "min_all": 8.19,
-      "median_all": 13.21,
+      "median_all": 13.22,
       "max_all": 65.32,
-      "pct_10y": 64.17,
+      "pct_10y": 63.33,
       "min_10y": 10.07,
-      "median_10y": 12.71,
+      "median_10y": 12.76,
       "max_10y": 16.86,
       "pct_5y": 71.67,
       "min_5y": 10.07,
       "median_5y": 12.05,
-      "max_5y": 15.8
+      "max_5y": 14.92
     },
     "pe_median": {
-      "current": 17.9,
-      "pct_all": 7.31,
+      "current": 17.87,
+      "pct_all": 6.9,
       "min_all": 12.94,
-      "median_all": 22.09,
+      "median_all": 22.06,
       "max_all": 58.64,
-      "pct_10y": 7.5,
+      "pct_10y": 6.67,
       "min_10y": 16.21,
-      "median_10y": 21.08,
+      "median_10y": 21.03,
       "max_10y": 30.93,
       "pct_5y": 6.67,
       "min_5y": 17.31,
-      "median_5y": 20.33,
-      "max_5y": 27.74
+      "median_5y": 20.26,
+      "max_5y": 24.53
     },
     "pb": {
       "current": 1.34,
-      "pct_all": 17.69,
+      "pct_all": 17.62,
       "min_all": 1.16,
       "median_all": 1.58,
       "max_all": 7.09,
@@ -58,46 +58,46 @@
       "max_10y": 1.79,
       "pct_5y": 46.67,
       "min_5y": 1.16,
-      "median_5y": 1.37,
-      "max_5y": 1.69
+      "median_5y": 1.35,
+      "max_5y": 1.58
     },
     "pe_equal_weight": {
-      "current": 29.36,
-      "pct_all": 26.92,
+      "current": 29.7,
+      "pct_all": 29.89,
       "min_all": 17.83,
-      "median_all": 32.99,
+      "median_all": 32.96,
       "max_all": 70.37,
-      "pct_10y": 30.0,
+      "pct_10y": 34.17,
       "min_10y": 23.4,
-      "median_10y": 31.63,
+      "median_10y": 31.59,
       "max_10y": 46.03,
-      "pct_5y": 41.67,
+      "pct_5y": 48.33,
       "min_5y": 23.91,
       "median_5y": 29.84,
-      "max_5y": 37.78
+      "max_5y": 36.52
     },
     "erp": {
-      "current": 6.184901167315175,
-      "pct_all": 74.62,
+      "current": 6.219501167315175,
+      "pct_all": 75.1,
       "min_all": -2.4,
-      "median_all": 5.14,
+      "median_all": 5.15,
       "max_all": 8.4,
-      "pct_10y": 70.0,
+      "pct_10y": 70.83,
       "min_10y": 2.67,
-      "median_10y": 5.62,
+      "median_10y": 5.65,
       "max_10y": 7.76,
       "pct_5y": 46.67,
-      "min_5y": 4.7,
+      "min_5y": 5.18,
       "median_5y": 6.33,
       "max_5y": 7.76
     },
     "earnings_yield": {
       "current": 7.782101167315175,
-      "pct_all": 44.23,
+      "pct_all": 44.44,
       "min_all": 2.09,
-      "median_all": 7.98,
+      "median_all": 7.97,
       "max_all": 12.56,
-      "pct_10y": 34.17,
+      "pct_10y": 35.0,
       "min_10y": 6.27,
       "median_10y": 8.16,
       "max_10y": 10.41,
@@ -107,16 +107,16 @@
       "max_5y": 10.41
     },
     "dividend_yield_derived": {
-      "current": 2.3501958947606205,
-      "pct_all": 68.53,
+      "current": 2.173621614631527,
+      "pct_all": 38.89,
       "min_all": 1.52,
       "median_all": 2.26,
       "max_all": 3.36,
-      "pct_10y": 66.67,
+      "pct_10y": 35.0,
       "min_10y": 1.73,
-      "median_10y": 2.27,
+      "median_10y": 2.26,
       "max_10y": 3.36,
-      "pct_5y": 35.0,
+      "pct_5y": 20.0,
       "min_5y": 1.75,
       "median_5y": 2.55,
       "max_5y": 3.36
@@ -125,62 +125,62 @@
       "current": 10.428015564202335,
       "pct_all": 0.38,
       "min_all": 10.43,
-      "median_all": 12.53,
+      "median_all": 12.52,
       "max_all": 16.97,
       "pct_10y": 0.83,
       "min_10y": 10.43,
-      "median_10y": 11.82,
+      "median_10y": 11.81,
       "max_10y": 12.93,
       "pct_5y": 1.67,
       "min_5y": 10.43,
-      "median_5y": 11.2,
+      "median_5y": 11.16,
       "max_5y": 12.7
     },
-    "pe_pct_10y_current": 68.33
+    "pe_pct_10y_current": 67.5
   },
   "peers": {
     "上证50": {
-      "date": "2026-11-27",
-      "close": 2834.68,
-      "pe_ttm": 12.01,
-      "pe_ttm_pct_all": 69.58,
+      "date": "2026-12-01",
+      "close": 2841.74,
+      "pe_ttm": 11.97,
+      "pe_ttm_pct_all": 69.32,
       "pb": 1.26,
-      "pb_pct_all": 41.06
+      "pb_pct_all": 41.29
     },
     "中证500": {
-      "date": "2026-11-27",
-      "close": 6313.63,
-      "pe_ttm": 21.86,
-      "pe_ttm_pct_all": 34.31,
-      "pb": 1.98,
-      "pb_pct_all": 30.13
+      "date": "2026-12-01",
+      "close": 6496.36,
+      "pe_ttm": 22.44,
+      "pe_ttm_pct_all": 36.25,
+      "pb": 2.03,
+      "pb_pct_all": 32.5
     },
     "中证1000": {
-      "date": "2026-11-27",
-      "close": 5982.91,
-      "pe_ttm": 23.46,
-      "pe_ttm_pct_all": 23.29,
-      "pb": 1.89,
-      "pb_pct_all": 8.22
+      "date": "2026-12-01",
+      "close": 6195.44,
+      "pe_ttm": 24.31,
+      "pe_ttm_pct_all": 31.97,
+      "pb": 1.96,
+      "pb_pct_all": 12.93
     },
     "中证800": {
       "error": "AttributeError: 'NoneType' object has no attribute 'attrs'"
     }
   },
   "bond": {
-    "date": "2026-11-27",
-    "y10": 1.5972,
-    "y10_pct_all": 0.24
+    "date": "2026-12-01",
+    "y10": 1.5626,
+    "y10_pct_all": 0.02
   },
-  "index_close": 4063.06,
+  "index_close": 4082.27,
   "earnings": {
-    "eps_ttm": 316.19,
-    "eps_yoy_pct": -8.9,
+    "eps_ttm": 317.69,
+    "eps_yoy_pct": -8.5,
     "roe_current": 10.43,
     "roe_pct_10y": 0.8,
     "index_peak": 5688.54,
     "peak_date": "2007-10-31",
-    "drawdown_from_peak_pct": -28.6
+    "drawdown_from_peak_pct": -28.2
   },
   "bands": {
     "pe_10y": {
@@ -188,15 +188,15 @@
       "p20": 11.25,
       "p40": 11.76,
       "p50": 12.26,
-      "p60": 12.56,
+      "p60": 12.59,
       "p80": 13.42,
       "p90": 13.88
     },
     "pb_10y": {
       "p10": 1.25,
       "p20": 1.31,
-      "p40": 1.396,
-      "p50": 1.445,
+      "p40": 1.39,
+      "p50": 1.44,
       "p60": 1.46,
       "p80": 1.592,
       "p90": 1.65
@@ -204,9 +204,9 @@
     "erp_10y": {
       "p10": 3.65,
       "p20": 4.35,
-      "p40": 5.32,
-      "p50": 5.62,
-      "p60": 5.92,
+      "p40": 5.34,
+      "p50": 5.65,
+      "p60": 5.93,
       "p80": 6.49,
       "p90": 6.69
     },
@@ -216,22 +216,22 @@
       "p40": 11.46,
       "p50": 11.69,
       "p60": 11.96,
-      "p80": 13.07,
-      "p90": 13.34
+      "p80": 13.04,
+      "p90": 13.33
     },
     "pb_5y": {
       "p10": 1.229,
       "p20": 1.258,
       "p40": 1.32,
-      "p50": 1.365,
+      "p50": 1.355,
       "p60": 1.38,
       "p80": 1.45,
-      "p90": 1.461
+      "p90": 1.46
     },
     "erp_5y": {
-      "p10": 5.54,
-      "p20": 5.71,
-      "p40": 6.07,
+      "p10": 5.59,
+      "p20": 5.72,
+      "p40": 6.09,
       "p50": 6.33,
       "p60": 6.47,
       "p80": 6.69,
@@ -239,10 +239,10 @@
     }
   },
   "csindex": {
-    "date": "2026-11-27",
-    "pe1": 13.96,
-    "pe2": 15.3,
-    "dy1": 3.0,
-    "dy2": 2.68
+    "date": "2026-12-01",
+    "pe1": 13.99,
+    "pe2": 15.36,
+    "dy1": 2.96,
+    "dy2": 2.63
   }
 }
